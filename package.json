@@ -26,5 +26,8 @@
   "license": "MIT",
   "devDependencies": {
     "vitepress": "^1.6.4"
+  },
+  "overrides": {
+    "ws": "^8.23.2"
   }
 }
